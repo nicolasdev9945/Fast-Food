@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/cart/page": "/cart",
+  "/checkout/page": "/checkout",
+  "/order/[id]/page": "/order/[id]",
+  "/page": "/",
+  "/profile/page": "/profile",
+  "/sitemap.xml/route": "/sitemap.xml"
+}
